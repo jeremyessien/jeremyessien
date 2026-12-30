@@ -9,7 +9,7 @@ Most of my work is in private repositories, so I built a library for it. **[Open
 **Out in the open**
 
 - **[Poise](https://github.com/jeremyessien/poise)**: motion for Flutter apps, in ten words your AI agent already knows.
-- **[MoonScout](https://github.com/jeremyessien/solana-momentum-sniper)**: a Solana trading bot that is mostly good at saying no. Paper trades only, for now.
+- **[MoonScout](https://github.com/jeremyessien/solana-momentum-sniper)**: can a bot trade new Solana tokens by being picky instead of fast? It recorded 32,368 launches, and only 175 got off the launchpad. Paper trades only, for now.
 - **[Engineering Journal](https://github.com/jeremyessien/engineering-journal)**: one project a week, built by hand, on the layers underneath the apps.
 - **[Google Maps Automation](https://github.com/jeremyessien/google_maps_automation)**: a Mac app that sets up Google Maps in a Flutter project for you.
 
